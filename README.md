@@ -1,6 +1,6 @@
 <p align="center">
   <img
-    src="https://tobykillen.com/github/readme?v=6"
+    src="https://tobykillen.com/github/readme?v=20261228-1"
     alt="Toby Killen — Site Reliability Engineer and Software Engineer"
     width="100%"
   />
