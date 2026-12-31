@@ -8,7 +8,7 @@
 
 <p align="center">
   <img
-    src="https://tobykillen.com/github/schpin?v=20261228-1"
+    src="https://tobykillen.com/github/schpin?v=20261231-1"
     alt="Schpin"
     width="100%"
   />
