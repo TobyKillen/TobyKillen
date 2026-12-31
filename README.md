@@ -14,6 +14,14 @@
   />
 </p>
 
+<p align="center">
+  <img
+    src="https://tobykillen.com/github/belfast?v=20261231-1"
+    alt="A pixel-art room looking out over Belfast, showing the time and weather there now"
+    width="100%"
+  />
+</p>
+
 ## Selected projects
 
 | Project | What it does | Built with |
